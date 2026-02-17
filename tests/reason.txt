@@ -1,0 +1,2 @@
+This folder holds the text cases for your project (Not learned until CP3).
+These are written by you to make sure your code doesn't break itself.
